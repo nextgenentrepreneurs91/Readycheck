@@ -8,6 +8,9 @@ import Home from "./pages/Home";
 import ChatPage from "./pages/ChatPage";
 import RoleCard from "./pages/RoleCard";
 import DeploymentDashboard from "./pages/DeploymentDashboard";
+import DeploymentsList from "./pages/DeploymentsList";
+import VolunteerVerification from "./pages/VolunteerVerification";
+import DeploymentPlanEditor from "./pages/DeploymentPlanEditor";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -15,8 +18,11 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/chat"} component={ChatPage} />
-      <Route path={"/role/:id"} component={RoleCard} />
+      <Route path={"/deployments"} component={DeploymentsList} />
       <Route path={"/deployments/:id"} component={DeploymentDashboard} />
+      <Route path={"/role/:id"} component={RoleCard} />
+      <Route path={"/verify"} component={VolunteerVerification} />
+      <Route path={"/plan-editor"} component={DeploymentPlanEditor} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

@@ -204,6 +204,33 @@ function DashboardHome() {
 
           <Card className="card-elevated">
             <CardHeader>
+              <CardTitle>Test All Features</CardTitle>
+              <CardDescription>Quick links to test each part of the platform</CardDescription>
+            </CardHeader>
+            <CardContent className="grid md:grid-cols-2 gap-3 mb-6">
+              <Button variant="outline" onClick={() => navigate("/chat")} className="justify-start">
+                Chat Interface
+              </Button>
+              <Button variant="outline" onClick={() => navigate("/plan-editor")} className="justify-start">
+                Plan Editor
+              </Button>
+              <Button variant="outline" onClick={() => navigate("/role/1")} className="justify-start">
+                Role Card
+              </Button>
+              <Button variant="outline" onClick={() => navigate("/verify")} className="justify-start">
+                Verification
+              </Button>
+              <Button variant="outline" onClick={() => navigate("/deployments/1")} className="justify-start">
+                Dashboard
+              </Button>
+              <Button variant="outline" onClick={() => navigate("/deployments")} className="justify-start">
+                Deployments List
+              </Button>
+            </CardContent>
+          </Card>
+
+          <Card className="card-elevated">
+            <CardHeader>
               <CardTitle>Quick Start Guide</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
