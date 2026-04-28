@@ -24,5 +24,19 @@ export default defineConfig({
   server: {
     host: true,
     allowedHosts: true,
+    proxy: {
+      "/api": {
+        target: "http://localhost:3004",
+        changeOrigin: true,
+      },
+      "/oauth": {
+        target: "http://localhost:3004",
+        changeOrigin: true,
+      },
+      "/storage-proxy": {
+        target: "http://localhost:3004",
+        changeOrigin: true,
+      },
+    },
   },
 });
